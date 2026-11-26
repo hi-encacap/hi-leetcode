@@ -1,0 +1,19 @@
+{
+  "name": "welcome-to-leetcode",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "run": "node runtime/run.ts run",
+    "submit": "node runtime/run.ts submit",
+    "new": "node runtime/new.ts",
+    "test": "node --test runtime/tests/*.test.ts",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

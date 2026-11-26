@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run current problem",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/runtime/run.ts",
+      "args": ["run", "${fileDirname}"],
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Submit current problem",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/runtime/run.ts",
+      "args": ["submit", "${fileDirname}"],
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}
